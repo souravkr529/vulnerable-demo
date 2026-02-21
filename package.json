@@ -4,10 +4,10 @@
   "description": "A demo app full of security holes and bad code",
   "main": "server.js",
   "dependencies": {
-    "express": "4.0.0",
-    "lodash": "4.17.15",
-    "axios": "0.18.0",
-    "mysql": "2.10.0" 
+    "express": "4.22.0",
+    "lodash": "4.17.23",
+    "axios": "1.13.5",
+    "mysql": "2.14.0" 
   },
   "scripts": {
     "start": "node server.js"
